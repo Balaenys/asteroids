@@ -23,3 +23,7 @@ class CircleShape(pygame.sprite.Sprite):
     def update(self, dt: float) -> None:
         # must override
         pass
+
+
+PLAYER_RADIUS = 20
+LINE_WIDTH = 2
