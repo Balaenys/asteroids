@@ -24,6 +24,6 @@ class CircleShape(pygame.sprite.Sprite):
         # must override
         pass
 
-
-PLAYER_RADIUS = 20
-LINE_WIDTH = 2
+    def collides_with(self, other: "CircleShape") -> bool:
+        distance = self.position.distance_to(other.position)
+        return distance <= self.radius + other.radius
